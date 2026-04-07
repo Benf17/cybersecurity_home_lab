@@ -8,3 +8,6 @@ This repository showcases my cybersecurity home lab projects, which are a collec
 
 ### 1 Cybersecurity Tools
 - [Exploring Ubuntu Home Lab](1_Cybersecurity_Tools/Exploring%20Ubuntu%20Home%20Lab.md)
+
+### 2 Environment Variable & Set-UID
+- [Environment Varibale and Set-UID](Environment_Variable_and_Set_UID/Environment%20Variable%20&%20Set-UID%20Lab)
